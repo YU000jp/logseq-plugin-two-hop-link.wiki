@@ -1,4 +1,3 @@
-Welcome to the logseq-plugin-two-hop-link wiki!
 - outgoing links enable :boolean
   - `true` default
   - `false`
